@@ -1,3 +1,4 @@
 type = "text"
 title = "CV"
 source = "cv.md"
+pdf = "/Oscar_Puming_Jiang_CV.pdf"

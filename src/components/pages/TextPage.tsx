@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import ReactMarkdown from 'react-markdown';
+import { ArrowDownTrayIcon } from '@heroicons/react/24/outline';
 import { TextPageConfig } from '@/types/page';
 
 interface TextPageProps {
@@ -18,7 +19,19 @@ export default function TextPage({ config, content, embedded = false }: TextPage
             transition={{ duration: 0.6, delay: 0.4 }}
             className={embedded ? "" : "max-w-3xl mx-auto"}
         >
-            <h1 className={`${embedded ? "text-2xl" : "text-4xl"} font-serif font-bold text-primary mb-4`}>{config.title}</h1>
+            <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 mb-4">
+                <h1 className={`${embedded ? "text-2xl" : "text-4xl"} font-serif font-bold text-primary`}>{config.title}</h1>
+                {config.pdf && (
+                    <a
+                        href={config.pdf}
+                        download
+                        className="inline-flex items-center gap-2 rounded-lg border border-accent/40 px-3 py-1.5 text-sm font-medium text-accent transition-colors duration-200 hover:bg-accent/10"
+                    >
+                        <ArrowDownTrayIcon className="h-4 w-4" aria-hidden="true" />
+                        Download PDF
+                    </a>
+                )}
+            </div>
             {config.description && (
                 <p className={`${embedded ? "text-base" : "text-lg"} text-neutral-600 dark:text-neutral-500 mb-8 max-w-2xl`}>
                     {config.description}

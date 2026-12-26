@@ -12,6 +12,8 @@ export interface PublicationPageConfig extends BasePageConfig {
 export interface TextPageConfig extends BasePageConfig {
     type: 'text';
     source: string;
+    /** Path of a PDF in public/; shows a "Download PDF" button next to the page title. */
+    pdf?: string;
 }
 
 export interface ProfileOutreach {

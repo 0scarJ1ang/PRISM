@@ -30,7 +30,7 @@ location_details = [
   "National University of Singapore, Singapore"
 ]
 google_scholar = "https://scholar.google.com"
-orcid = "https://orcid.org"
+# orcid = "https://orcid.org/0000-0000-0000-0000"  # hidden for now; fill in a real ORCID iD to show it
 github = "https://github.com/0scarJ1ang"
 linkedin = "https://www.linkedin.com/in/puming-jiang-a2b312420/"
 
