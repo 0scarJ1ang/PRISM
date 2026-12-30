@@ -6,12 +6,26 @@ description = "I am committed to helping students build a strong conceptual foun
 title = "CS3264 Foundations of Machine Learning"
 subtitle = "Teaching Assistant"
 date = "2026–2027"
-content = "Foundations of machine learning, covering core theory and algorithms, supervised and unsupervised learning, and practical methods for learning from data."
+content = """
+Led weekly tutorials on core machine learning theory and algorithms, preparing step-by-step supplementary notes and connecting foundational concepts to current methods.
+
+Selected feedback (100% positive overall rating):
+
+> “Oscar is one of the best TAs I have ever met. […] He is always trying to help us understand the materials better by providing us with additional notes, which I found very useful.”
+
+> “He can explain the intuition behind difficult math and make abstract concept[s] feel concrete.”
+"""
 tags = ["Undergraduate", "CS"]
 
 [[items]]
 title = "CS5340 Uncertainty Modelling in AI"
 subtitle = "Teaching Assistant"
 date = "2025–2026"
-content = "Reasoning under uncertainty with probabilistic graphical models, covering Bayesian and Markov networks, conditional independence, inference, and learning from data."
+content = """
+Led weekly tutorials on probabilistic graphical models, covering Bayesian and Markov networks, conditional independence, inference, and learning from data, and answered student questions on the course forum.
+
+Selected feedback:
+
+> “The TA provides helpful and timely feedback.” · “Very committed in teaching.”
+"""
 tags = ["Master-Level", "CS"]
