@@ -40,9 +40,10 @@ title = "Selected Publications"
 filter = "selected"
 limit = 5
 
-[[sections]]
-id = "news"
-type = "list"
-title = "News"
-source = "news.toml"
+# News is hidden for now; uncomment to show it again (items are in news.toml)
+# [[sections]]
+# id = "news"
+# type = "list"
+# title = "News"
+# source = "news.toml"
 
